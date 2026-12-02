@@ -8,16 +8,6 @@ Projeto Final da disciplina **Desenvolvimento de Interfaces** (2/2026), do curso
 
 > **Login de teste:** qualquer e-mail válido (ex.: `nome@exemplo.com`) com senha de 6 ou mais caracteres. O login é simulado.
 
-## 📸 Prévia
-
-| Página inicial | Atalhos, benefícios e ofertas |
-|---|---|
-| ![Página inicial](docs/home.png) | ![Categorias e ofertas](docs/categorias.png) |
-
-| Produtos com filtros | Página de produto |
-|---|---|
-| ![Produtos](docs/produtos.png) | ![Produto](docs/produto.png) |
-
 ## ✨ Funcionalidades
 
 - **Página de login** com validação de e-mail e senha e saudação "Olá, nome" no cabeçalho.
